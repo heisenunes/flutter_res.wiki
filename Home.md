@@ -1,5 +1,3 @@
-# Home
-
 Welcome to our **Comprehension and Evolution of Software** group project wiki!  
 In this assignment, we:
 
