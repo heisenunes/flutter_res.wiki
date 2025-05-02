@@ -1,4 +1,7 @@
-# Issue Identification  
+# Issue Identification
+
+**GitHub Fork** : The [link](https://github.com/KevynSM/packages) to the fork created to solve the issue.
+  
 **GitHub Issue**:   [[go_router] `requestFocus` not passed to Navigator in build](https://github.com/flutter/flutter/issues/166972)
 
 **Problem**: The `requestFocus` property in `GoRouter` was not being forwarded to the underlying `Navigator` widget, breaking focus management during navigation.  
