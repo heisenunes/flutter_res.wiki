@@ -19,7 +19,7 @@ Use the links below to navigate the wiki:
 - **[Issue 3: Triage & Fix](Issue-3)**  
   Details of the third issue, proposed patch, and submission process.
 
-- **[Project Maintainability Status](Project-Maintainability-Status)**
+- **[Project Maintainability Status](Project-Maintainability-Status)**  
   Provides a brief insight into our assessment of the "maintainability" status (cost/effort to add/fix features/faults) of the project based on our experience while tackling the issues. We use a 6-scaled rating (A to F) and a Likert-scale (1 to 5) to score the quality level of knowledge artefacts (documentation, source code, community support, etc.), detailing and explaining why we gave each rating while also suggesting concrete improvements on each artefact. 
 
 ---
