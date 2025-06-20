@@ -22,6 +22,11 @@ Use the links below to navigate the wiki:
 - **[Project Maintainability Status](Project-Maintainability-Status)**  
   Provides a brief insight into our assessment of the "maintainability" status (cost/effort to add/fix features/faults) of the project based on our experience while tackling the issues. We use a 6-scaled rating (A to F) and a Likert-scale (1 to 5) to score the quality level of knowledge artefacts (documentation, source code, community support, etc.), detailing and explaining why we gave each rating while also suggesting concrete improvements on each artefact. 
 
+- **Peer Self-Assessment**
+  - Francisco Nunes: 33%
+  - Pedro Veloso: 33%
+  - Kévyn Marins: 33% 
+
 ---
 
 *Feel free to update this Home page as we progress or add new links to milestones, meeting notes, or other resources.*
